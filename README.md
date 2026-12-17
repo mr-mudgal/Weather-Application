@@ -22,6 +22,6 @@ Result with multiple cities!
 
 Version - 1.0.0
 Other Details of the project can be found in the package.json file.
-
-Thank You
-Developed / Coded / Created / Designed (from scratch) : by |  RISHABH MUDGAL
+---
+<p align="center">Thank You</p>
+<pre align="center">⎬coded by⎨ ⌘‣ <a href="https://github.com/mr-mudgal" style="color: green; text-decoration: none">Mr. Mudgal</a> | <a href="https://linkedin.com/in/mr-mudgal" style="color: green; text-decoration: none">LinkedIn</a><br>Code with Intent;<br>Ship with Reliability.</pre>
